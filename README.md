@@ -3,6 +3,8 @@
 
 A deep learning web app that identifies plant diseases from leaf images. Upload a photo of a leaf and the model predicts the disease (or confirms the plant is healthy) with a confidence score.
 
+🔗 **[Try the Live Demo](https://plant-disease-detector-dbqffopvb3xufxnjhmepjb.streamlit.app)**
+
 ## Demo
 
 Upload an image → get an instant prediction with class probabilities for all 15 disease/health categories.
